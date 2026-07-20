@@ -4,7 +4,7 @@ import FramerMultiSlideCarousel from "@/components/Carousel";
 import { SectionTitle } from "@/components/SectionTitle";
 import { Timeline } from "@/components/Timeline";
 import { TypingLoop } from "@/components/TypingText";
-import { AnimatePresence, motion } from "motion/react";
+import { motion } from "motion/react";
 import Image from "next/image";
 import { FaAngular, FaBootstrap, FaCode, FaCss3Alt, FaDocker, FaDownload, FaFigma, FaGitAlt, FaGithub, FaHtml5, FaJava, FaLinkedin, FaNodeJs, FaPython, FaReact } from "react-icons/fa";
 import { SiExpress, SiFirebase, SiJest, SiMongodb, SiMysql, SiNestjs, SiNextdotjs, SiPostgresql, SiPostman, SiTailwindcss, SiTypescript, SiVercel } from "react-icons/si";
@@ -120,6 +120,21 @@ export default function Home() {
 
   const projectsSections = [
     {
+      title: "Ecommerce",
+      description: `Este projeto está em desenvolvimento e tem como objetivo criar 
+      um Ecommerce completo, com funcionalidades de cadastro de produtos, 
+      carrinho de compras, checkout e integração com gateway de pagamento.`,
+      img: "/ecommerce.png",
+      link: undefined,
+      technologies: [
+        "React",
+        "TypeScript",
+        "NestJS",
+        "SQL",
+        "Jest"
+      ]
+    },
+    {
       title: "Gerenciador de Tarefas",
       description: `Este projeto é um Gerenciador de Tarefas que permite criar, 
       ler, atualizar e deletar tarefas. Com ele, é possível organizar tarefas e 
@@ -165,7 +180,6 @@ export default function Home() {
         "CSS"
       ]
     },
-
     {
       title: "Quiz JS Puro",
       description: "Quiz com 10 perguntas sobre alguams matérias feito com com Javascript puro",
@@ -196,22 +210,22 @@ export default function Home() {
             gap-10
           "
         >
-            <motion.div
-              key="about-me"
-              className="max-w-240 pr-8"
-              initial={{ x: -40, opacity: 0 }}
-              animate={{ x: 0, opacity: 1 }}
-              exit={{ x: -40, opacity: 0 }}
-              transition={{ duration: 0.6, ease: "easeOut" }}
-            >
-              <h1 className="text-[3.2rem] font-bold leading-[1.3]">Olá, eu sou <span>Leonardo Leal</span></h1>
-              {TypingLoop()}
-              <p className="text-[1.2rem] m-[2rem_0]">Desenvolvedor Fullstack Júnior focado em criação de aplicações web modernas, APIs REST e integração entre frontend e backend.
-                Atuo com Node.js, NestJS, React, Angular e TypeScript, desenvolvendo soluções escaláveis com foco em performance, organização de código e experiência do usuário.</p>
-              <div className="flex gap-4">
-                <a
-                  href="https://github.com/LeonardoLealAlbuquerque"
-                  className="
+          <motion.div
+            key="about-me"
+            className="max-w-240 pr-8"
+            initial={{ x: -40, opacity: 0 }}
+            animate={{ x: 0, opacity: 1 }}
+            exit={{ x: -40, opacity: 0 }}
+            transition={{ duration: 0.6, ease: "easeOut" }}
+          >
+            <h1 className="text-[3.2rem] font-bold leading-[1.3]">Olá, eu sou <span>Leonardo Leal</span></h1>
+            {TypingLoop()}
+            <p className="text-[1.2rem] m-[2rem_0]">Desenvolvedor Fullstack Júnior focado em criação de aplicações web modernas, APIs REST e integração entre frontend e backend.
+              Atuo com Node.js, NestJS, React, Angular e TypeScript, desenvolvendo soluções escaláveis com foco em performance, organização de código e experiência do usuário.</p>
+            <div className="flex gap-4">
+              <a
+                href="https://github.com/LeonardoLealAlbuquerque"
+                className="
                   size-14 flex items-center justify-center
                   border-2 border-(--main-color)
                   rounded-full
@@ -222,12 +236,12 @@ export default function Home() {
                   hover:shadow-[0_0_15px_var(--main-color)]
                   transition-all duration-300
                 "
-                >
-                  <FaGithub size={28} />
-                </a>
-                <a
-                  href="https://www.linkedin.com/in/leonardo-leal-de-albuquerque/"
-                  className="
+              >
+                <FaGithub size={28} />
+              </a>
+              <a
+                href="https://www.linkedin.com/in/leonardo-leal-de-albuquerque/"
+                className="
                   size-14 flex items-center justify-center
                   border-2 border-(--main-color)
                   rounded-full
@@ -238,41 +252,41 @@ export default function Home() {
                   hover:shadow-[0_0_15px_var(--main-color)]
                   transition-all duration-300
                 ">
-                  <FaLinkedin size={28} />
-                </a>
-              </div>
-              <div className="flex gap-4 mt-6 mb-6">
-                <a
-                  href="/Leonardo_Leal_CV.pdf"
-                  download
-                  className="
+                <FaLinkedin size={28} />
+              </a>
+            </div>
+            <div className="flex gap-4 mt-6 mb-6">
+              <a
+                href="/Leonardo_Leal_CV.pdf"
+                download
+                className="
                   bg-(--main-color) text-background p-4 rounded-xl flex gap-2 items-center
                   cursor-pointer hover:bg-(--main-color)
                   hover:text-white
                   hover:scale-110
                   hover:shadow-[0_0_15px_var(--main-color)]
                   transition-all duration-300">
-                  <FaDownload /> Baixar CV
-                </a>
-              </div>
-            </motion.div>
-            <motion.div
-              key="image"
-              className="relative"
-              initial={{ y: -80, opacity: 0 }}
-              animate={{ y: 0, opacity: 1 }}
-              transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }}
-            >
-              <div className="relative p-2 rounded-full overflow-hidden">
-                <Image
-                  src="/personal_image.jpg"
-                  width={1200}
-                  height={1200}
-                  alt="Perfil"
-                  className="rounded-full border-4 border-white/5"
-                />
-              </div>
-            </motion.div>
+                <FaDownload /> Baixar CV
+              </a>
+            </div>
+          </motion.div>
+          <motion.div
+            key="image"
+            className="relative"
+            initial={{ y: -80, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }}
+          >
+            <div className="relative p-2 rounded-full overflow-hidden">
+              <Image
+                src="/personal_image.jpg"
+                width={1200}
+                height={1200}
+                alt="Perfil"
+                className="rounded-full border-4 border-white/5"
+              />
+            </div>
+          </motion.div>
         </section>
         <motion.section
           id="skills"
@@ -393,13 +407,14 @@ export default function Home() {
                       overflow-hidden
                     "
                   >
-                    <Image
-                      src={project.img}
-                      width={1000}
-                      height={1000}
-                      alt={project.title}
-                    />
-
+                    <div className="relative w-full aspect-video overflow-hidden">
+                      <Image
+                        src={project.img}
+                        fill
+                        className="object-cover"
+                        alt={project.title}
+                      />
+                    </div>
                     <div className="p-6">
                       <h3 className="font-bold text-2xl mb-2">
                         {project.title}
