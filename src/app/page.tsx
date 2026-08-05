@@ -124,7 +124,7 @@ export default function Home() {
       description: `Este projeto está em desenvolvimento e tem como objetivo criar 
       um Ecommerce completo, com funcionalidades de cadastro de produtos, 
       carrinho de compras, checkout e integração com gateway de pagamento.`,
-      img: "/ecommerce.png",
+      img: "/ecommerce.JPG",
       link: undefined,
       technologies: [
         "React",
