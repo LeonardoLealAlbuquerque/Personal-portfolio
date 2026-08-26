@@ -144,11 +144,11 @@ export default function Home() {
       link: "https://github.com/LeonardoLealAlbuquerque/Desafio-Gerenciador-Tarefas",
       technologies: [
         "React",
+        "Express",
         "TypeScript",
         "Node.js",
-        "NestJS",
-        "MongoDB",
-        "Tailwind"
+        "SQL",
+        "SQLite"
       ]
     },
     {
@@ -174,10 +174,11 @@ export default function Home() {
       img: "/upTeses.JPG",
       link: "https://github.com/LeonardoLealAlbuquerque/UpTeses-REUPLOAD",
       technologies: [
-        "React",
-        "TypeScript",
-        "Marvel API",
-        "CSS"
+        "Javascript",
+        "Node.js",
+        "Handlebars",
+        "Bootstrap",
+        "MongoDB"
       ]
     },
     {
@@ -186,9 +187,8 @@ export default function Home() {
       img: "/quizJSPuro.JPG",
       link: "https://github.com/LeonardoLealAlbuquerque/Qccuiz-JS_Puro-master",
       technologies: [
-        "React",
-        "TypeScript",
-        "Marvel API",
+        "Javascript",
+        "HTML",
         "CSS"
       ]
     },
