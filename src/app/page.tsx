@@ -257,7 +257,7 @@ export default function Home() {
             </div>
             <div className="flex gap-4 mt-6 mb-6">
               <a
-                href="/Leonardo_Leal_CV.pdf"
+                href="/Leonardo_Leal_de_Albuquerque.pdf"
                 download
                 className="
                   bg-(--main-color) text-background p-4 rounded-xl flex gap-2 items-center
