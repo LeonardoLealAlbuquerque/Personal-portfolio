@@ -125,13 +125,31 @@ export default function Home() {
       um Ecommerce completo, com funcionalidades de cadastro de produtos, 
       carrinho de compras, checkout e integração com gateway de pagamento.`,
       img: "/ecommerce.JPG",
-      link: undefined,
+      link: 'https://github.com/LeonardoLealAlbuquerque/NestJS-React-Ecommerce',
       technologies: [
         "React",
         "TypeScript",
         "NestJS",
         "SQL",
         "Jest"
+      ]
+    },
+    {
+      title: "AI Agent Sales",
+      description: `Aplicação full stack que apoia equipes comerciais B2B na consulta 
+      de clientes, pedidos, faturas e análise de risco de crédito. Conta com um 
+      agente de IA conversacional em streaming integrado a uma base de conhecimento 
+      vetorial (RAG) sobre políticas de negociação e operações REST para gestão comercial.`,
+      img: '/AI_Agent_sales.png',
+      link: "https://github.com/LeonardoLealAlbuquerque/AI_Agent_sales",
+      technologies: [
+        "React",
+        "TypeScript",
+        "Python",
+        "FastAPI",
+        "LangChain",
+        "ChromaDB",
+        "SQLite"
       ]
     },
     {
@@ -149,6 +167,20 @@ export default function Home() {
         "Node.js",
         "SQL",
         "SQLite"
+      ]
+    },
+    {
+      title: "Tela de Login com Spring Boot + React",
+      description: `Este projeto é uma tela de login desenvolvida com Spring Boot no backend e React no frontend. Ele permite que os usuários façam login em uma aplicação web, utilizando autenticação baseada em JWT (JSON Web Token) para garantir a segurança das informações.`,
+      img: "/Login_springboot.png",
+      link: "https://github.com/LeonardoLealAlbuquerque/Tela_Login_Spring_React-main",
+      technologies: [
+        "React",
+        "Java",
+        "Spring Boot",
+        "Spring Security",
+        "JWT",
+        "H2"
       ]
     },
     {
