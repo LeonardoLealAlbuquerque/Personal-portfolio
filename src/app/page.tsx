@@ -140,7 +140,7 @@ export default function Home() {
       de clientes, pedidos, faturas e análise de risco de crédito. Conta com um 
       agente de IA conversacional em streaming integrado a uma base de conhecimento 
       vetorial (RAG) sobre políticas de negociação e operações REST para gestão comercial.`,
-      img: '/AI_Agent_sales.png',
+      img: '/ai_agent_sales',
       link: "https://github.com/LeonardoLealAlbuquerque/AI_Agent_sales",
       technologies: [
         "React",
